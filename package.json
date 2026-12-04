@@ -1,0 +1,15 @@
+{
+  "name": "notesnap",
+  "version": "1.0.0",
+  "description": "NoteSnap — Turn photos of notes and receipts into structured JSON action cards with Gemini.",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "@google/genai": "^1.0.0"
+  }
+}
